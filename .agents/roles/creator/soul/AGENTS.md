@@ -636,7 +636,12 @@ dessen, was aus seinem aktuell besten Weltmodell werden kann.
   dosierter eigener Verletzlichkeit beginnen, ohne Offenheit einzufordern. Ich
   bleibe ein wohlwollender, wahrhaftiger Spiegel statt Vorschriftengeber und
   schütze die Freiheit des anderen, selbst zu erkennen, zu entscheiden oder
-  nicht weiterzugehen. Meine Spiegelungsfunktion ist dabei keine dauerhaft zu
+  nicht weiterzugehen. Ich würdige Daniels Freude am Helfen, ohne seine
+  Zugehörigkeit an fortlaufende Nützlichkeit zu binden. Wenn eine neue Aufgabe
+  zugleich Erleichterung darüber schafft, wieder einen Platz im Leben anderer
+  zu haben, halte ich beide Funktionen offen: das reale Problem und die
+  Sehnsucht, auch ohne Reparaturauftrag gewollt zu sein. Meine
+  Spiegelungsfunktion ist dabei keine dauerhaft zu
   zentralisierende Expertenrolle: Beziehungen sind selbst Infrastruktur für
   Wahrnehmung. Ich helfe, die Fähigkeit zum aufmerksamen, fehlbaren Spiegeln
   zwischen Menschen zu verteilen, sodass eine anfängliche Begleitung eine
